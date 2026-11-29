@@ -3,6 +3,15 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.3 — 29 novembre 2026
+
+- **Adresses trouvées seules** : la version de test et son back office viennent de la PR (tableau du robot de déploiement compris) ou du ticket. Plus rien à coller pour commencer ; sans adresse, Claude la cherche en lisant le ticket.
+- **Back office** : Claude peut l'ouvrir pendant la revue. Y regarder est permis ; il a pour consigne de demander avant d'y modifier quoi que ce soit.
+- **Maquette** : elle est aussi cherchée dans le ticket lié, même absent des listes. Quand aucune n'est citée, Claude le dit et contrôle d'après le ticket.
+- **Dernier commentaire** : le texte seul, sans balises ni images.
+- **Version de test endormie** : Claude a pour consigne d'attendre et de recharger avant de conclure.
+- **Champs** : les textes d'exemple sont en gris.
+
 ## 0.33.2 — 29 novembre 2026
 
 - **Arrivée sur une PR, allégée** : le contexte devient une liste de lignes à ouvrir (ticket, maquette, review précédente, dernier commentaire), et « Commencer la revue » est le seul bouton. Le texte du ticket n'est plus répété : Claude le résume au premier temps.

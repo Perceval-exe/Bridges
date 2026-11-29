@@ -3,6 +3,15 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.3 — November 29, 2026
+
+- **Addresses found on their own**: the test build and its back office come from the PR (deployment bot table included) or the ticket. Nothing to paste to get started; with no address, Claude looks for it while reading the ticket.
+- **Back office**: Claude can open it during the review. Looking is allowed; it is instructed to ask before changing anything there.
+- **Mockup**: also looked up in the linked ticket, even when that ticket is in no list. When none is mentioned, Claude says so and checks against the ticket.
+- **Last comment**: the text only, without markup or images.
+- **Sleeping test build**: Claude is instructed to wait and reload before drawing a conclusion.
+- **Fields**: example texts are now gray.
+
 ## 0.33.2 — November 29, 2026
 
 - **Opening a PR, lighter**: the context becomes a list of rows to open (ticket, mockup, previous review, last comment), and “Start review” is the only button. The ticket text is no longer repeated: Claude sums it up in the first step.
