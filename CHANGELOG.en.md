@@ -3,6 +3,10 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.1 — November 29, 2026
+
+- **Opening a PR**: the same structure as the live review. The ticket reads on the right, its context on the left (ticket, mockup, previous review, last comment), and “Start review” sits where the next actions will be. Previous reviews stay available with “View”.
+
 ## 0.33.0 — November 29, 2026
 
 - **Live review**: a single conversation, from the ticket to the review. Claude sums up the ticket, drives the test build in the browser (Chrome or Brave, with the Claude in Chrome extension) while saying what it sees, gives a summary, then prepares the review. The checks stay visible on the left.

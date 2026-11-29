@@ -3,6 +3,10 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.1 — 29 novembre 2026
+
+- **Arrivée sur une PR** : la même structure que la revue en direct. Le ticket se lit à droite, son contexte à gauche (ticket, maquette, review précédente, dernier commentaire), et « Commencer la revue » est au même endroit que les gestes suivants. Les reviews précédentes restent accessibles avec « Consulter ».
+
 ## 0.33.0 — 29 novembre 2026
 
 - **Revue en direct** : une seule conversation, du ticket à la review. Claude résume le ticket, conduit la version de test dans le navigateur (Chrome ou Brave, avec l'extension Claude in Chrome) en disant ce qu'il voit, fait le bilan, puis prépare la review. Les contrôles restent affichés à gauche.
