@@ -3,6 +3,16 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.0 — 29 novembre 2026
+
+- **Revue en direct** : une seule conversation, du ticket à la review. Claude résume le ticket, conduit la version de test dans le navigateur (Chrome ou Brave, avec l'extension Claude in Chrome) en disant ce qu'il voit, fait le bilan, puis prépare la review. Les contrôles restent affichés à gauche.
+- **Connexion nécessaire** : quand la version de test est protégée, Claude s'arrête et la revue reprend une fois la connexion faite dans le navigateur.
+- **Notes à la volée** : écrites ou dictées pendant le test, elles attendent le bilan.
+- **Largeurs réelles** : Bridges règle la fenêtre du navigateur, jusqu'à 390 px, et lui rend sa taille à la fin. macOS demande une fois l'autorisation.
+- **Rien n'est publié** : Claude reste sur la version de test, et le texte de la review se colle et s'envoie sur GitHub.
+- **Figma et GitHub** : Linear est retiré, ainsi que GitLab et Jira, qui étaient annoncés.
+- **Mes issues** : « Attendent ma réponse » remplace « À moi de jouer ».
+
 ## 0.32.0 — 22 novembre 2026
 
 - **Nouveaux noms de sections** : « Mes issues » remplace « Mes demandes », « Anomalies » remplace « Maquettes manquantes », « Fusion de branche » remplace « Branches de travail ».

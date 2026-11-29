@@ -3,6 +3,16 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.0 — November 29, 2026
+
+- **Live review**: a single conversation, from the ticket to the review. Claude sums up the ticket, drives the test build in the browser (Chrome or Brave, with the Claude in Chrome extension) while saying what it sees, gives a summary, then prepares the review. The checks stay visible on the left.
+- **Sign-in needed**: when the test build is protected, Claude stops, and the review resumes once the sign-in is done in the browser.
+- **Notes on the fly**: written or dictated during the test, they wait for the summary.
+- **Real widths**: Bridges sizes the browser window, down to 390 px, and restores it at the end. macOS asks for permission once.
+- **Nothing is published**: Claude stays on the test build, and the review text is pasted and sent on GitHub.
+- **Figma and GitHub**: Linear is removed, along with GitLab and Jira, which had been announced.
+- **My issues**: “Awaiting my reply” replaces “My move”.
+
 ## 0.32.0 — November 22, 2026
 
 - **New section names**: “My issues” replaces “My requests”, “Anomalies” replaces “Missing mockups”, “Branch merge” replaces “Working branches”.
