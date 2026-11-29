@@ -3,6 +3,11 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.2 — 29 novembre 2026
+
+- **Arrivée sur une PR, allégée** : le contexte devient une liste de lignes à ouvrir (ticket, maquette, review précédente, dernier commentaire), et « Commencer la revue » est le seul bouton. Le texte du ticket n'est plus répété : Claude le résume au premier temps.
+- **Revue en direct** : la conversation occupe toute la largeur.
+
 ## 0.33.1 — 29 novembre 2026
 
 - **Arrivée sur une PR** : la même structure que la revue en direct. Le ticket se lit à droite, son contexte à gauche (ticket, maquette, review précédente, dernier commentaire), et « Commencer la revue » est au même endroit que les gestes suivants. Les reviews précédentes restent accessibles avec « Consulter ».
