@@ -3,6 +3,12 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.4 — 29 novembre 2026
+
+- **Plusieurs comptes GitHub** : un clic sur le nom, en bas à gauche, passe d'un compte à l'autre (aussi dans les réglages et avec ⌘K). Chaque compte garde ses listes, ses notifications et son équipe ; le compte du Terminal ne change pas.
+- **Ajouter un compte** : la connexion se fait dans le navigateur, puis Bridges passe au nouveau compte.
+- **Claude** : ses lectures et les reviews en attente passent par le compte choisi, jamais par un autre.
+
 ## 0.33.3 — 29 novembre 2026
 
 - **Adresses trouvées seules** : la version de test et son back office viennent de la PR (tableau du robot de déploiement compris) ou du ticket. Plus rien à coller pour commencer ; sans adresse, Claude la cherche en lisant le ticket.

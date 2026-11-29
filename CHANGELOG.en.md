@@ -3,6 +3,12 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.4 — November 29, 2026
+
+- **Several GitHub accounts**: a click on the name, at the bottom left, switches from one account to another (also in the settings and with ⌘K). Each account keeps its own lists, notifications and team; the Terminal account does not change.
+- **Add an account**: sign-in happens in the browser, then Bridges switches to the new account.
+- **Claude**: its reads and the pending reviews go through the chosen account, never another one.
+
 ## 0.33.3 — November 29, 2026
 
 - **Addresses found on their own**: the test build and its back office come from the PR (deployment bot table included) or the ticket. Nothing to paste to get started; with no address, Claude looks for it while reading the ticket.
