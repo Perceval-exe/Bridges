@@ -3,6 +3,15 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.5 — November 29, 2026
+
+- **Design review in a single conversation**: “Start the review” sums up the ticket, tests in the browser and gives a full return, with no steps or buttons in between. Points are adjusted by replying.
+- **GitHub filled in at the end**: “we are good” opens the PR page with the review comment filled in, to read over and send. Bridges sends nothing.
+- **More useful points**: blocking, gaps per card (expected, then actual), states, mobile, behavior, copy; previous rounds and the developer's replies are taken into account.
+- **Opening a PR**: each row says what it holds (ticket title, Figma screen, test address, last message).
+- **Notes**: those taken during the tests always make it into the return.
+- **Claude's texts**: bold and code now show.
+
 ## 0.33.4 — November 29, 2026
 
 - **Several GitHub accounts**: a click on the name, at the bottom left, switches from one account to another (also in the settings and with ⌘K). Each account keeps its own lists, notifications and team; the Terminal account does not change.
