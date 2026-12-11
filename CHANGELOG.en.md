@@ -3,6 +3,16 @@
 A version is published every Monday at 7 a.m. Each version is signed with “Developer ID” and notarized by Apple; the app
 offers to install it on its own.
 
+## 0.33.6 — December 11, 2026
+
+- **Opening a PR, in one column**: the ticket, the mockup (a green dot when linked) and the brief, written on its own when the PR opens, then kept. A single button, “Start the review”.
+- **Simpler review list**: one review request per row, with only what GitHub knows.
+- **During the review**: a loader says what is being done, step by step.
+- **The review comment is the result**: always up to date on the right, refined by talking with Claude on the left. The brief stays in its tab and can be regenerated.
+- **Previous feedback**: recalled on a tinted background when the PR has already been reviewed.
+- **Sending**: “Send to GitHub” opens the PR with the comment filled in, to read over and send; the sending state stays visible. “Run the review again” asks for confirmation.
+- **Polish**: alignment, spacing between the parts of the comment, aligned numbers, screenshots framed to their proportions.
+
 ## 0.33.5 — November 29, 2026
 
 - **Design review in a single conversation**: “Start the review” sums up the ticket, tests in the browser and gives a full return, with no steps or buttons in between. Points are adjusted by replying.

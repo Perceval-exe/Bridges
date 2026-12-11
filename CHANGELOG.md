@@ -3,6 +3,16 @@
 Une version est publiée chaque lundi à 7 h. Chaque version est signée « Developer ID » et notarisée par Apple ; l'application
 propose elle-même son installation.
 
+## 0.33.6 — 11 décembre 2026
+
+- **Arrivée sur une PR, sur une colonne** : le ticket, la maquette (un point vert quand elle est liée) et le brief, écrit seul à l'ouverture puis gardé. Un seul bouton, « Commencer la review ».
+- **Liste des reviews, simplifiée** : une demande de review par ligne, avec seulement ce que GitHub sait.
+- **Pendant la review** : un chargement dit ce qui se fait, étape par étape.
+- **Le commentaire de review est le résultat** : toujours à jour à droite, il s'ajuste en discutant avec Claude à gauche. Le brief reste dans son onglet, régénérable.
+- **Précédents retours** : rappelés sur un fond coloré quand la PR a déjà été relue.
+- **Envoi** : « Envoyer sur GitHub » ouvre la PR avec le commentaire rempli, à relire et à envoyer ; l'état de l'envoi reste visible. « Relancer la review » demande confirmation.
+- **Finitions** : alignements, espacement entre les parties du commentaire, numéros alignés, captures cadrées à leurs proportions.
+
 ## 0.33.5 — 29 novembre 2026
 
 - **Revue design, d'une seule conversation** : « Commencer la review » résume le ticket, teste dans le navigateur et rend un retour complet, sans étapes ni boutons entre les deux. Les retours s'ajustent en répondant.
