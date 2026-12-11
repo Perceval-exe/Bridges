@@ -2,7 +2,7 @@
 
 [Version française](README.md)
 
-![Bridges on a MacBook Pro: a review request, with the context prepared by Claude and the designer’s notes](docs/bridges-en.jpg)
+![Bridges on a MacBook Pro: a design review, with the conversation with Claude and the review comment ready to send to GitHub](docs/bridges-en.jpg)
 <sub>Demo mode of the app: sample data.</sub>
 
 Bridges is a macOS app for product designers. It connects Figma mockups to the development work tracked
@@ -19,7 +19,7 @@ the context written by Claude (started on request) and Claude’s feedback; on t
 
 | Screen | Goal | Claude’s analysis, on request |
 |---|---|---|
-| Review requests | Give a design review on a PR | Review preparation: what the PR changes, points to check, screens to compare, and test build. “Comparison” tab: a full account of the differences with the mockup, screen by screen, each difference stating whether it was seen in the test build or read in the code. No verdict and no written comment: the review stays the designer’s |
+| Design review | Give a design review on a PR | On opening, a brief of the ticket. “Start the review”: Claude tests the test build in the browser, compares it with the ticket and the mockup, then writes the review comment, which the designer refines by replying. “Send to GitHub” opens the PR with the comment filled in; the designer sends it |
 | Assigned to me | Identify the expected deliverable | Ticket summary, deliverables, Figma screens involved, points to check, branch to create, then mockup update by conversation |
 | Mentions | Answer a request | Context of the exchange and points to clarify before answering; the reply is written by the designer |
 | Created by me | Track a ticket | Progress, schedule (milestone, due date, sprint), and remaining work |

@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-![Bridges sur un MacBook Pro : une demande de relecture, avec le contexte préparé par Claude et les notes du designer](docs/bridges.jpg)
+![Bridges sur un MacBook Pro : une revue design, avec la conversation avec Claude et le commentaire de review prêt à envoyer sur GitHub](docs/bridges.jpg)
 <sub>Mode démo de l'application : données fictives.</sub>
 
 Bridges est une application macOS destinée aux product designers. Elle relie les maquettes Figma au travail de développement suivi
@@ -19,7 +19,7 @@ le contexte rédigé par Claude (lancé sur demande) et les retours de Claude, �
 
 | Écran | Objectif | Analyse de Claude, sur demande |
 |---|---|---|
-| Demandes de relecture | Rendre un avis design sur une PR | Préparation de la relecture : ce que change la PR, pistes à vérifier, écrans à comparer et version de test. Onglet « Comparaison » : bilan complet des écarts avec la maquette, écran par écran, chaque écart indiquant s'il a été vu sur la version de test ou lu dans le code. Aucun verdict ni commentaire rédigé : l'avis reste celui du designer |
+| Revue design | Rendre un avis design sur une PR | À l'ouverture, un brief du ticket. « Commencer la review » : Claude teste la version de test dans le navigateur, la compare au ticket et à la maquette, puis écrit le commentaire de review, que le designer ajuste en lui répondant. « Envoyer sur GitHub » ouvre la PR avec le commentaire rempli ; le designer l'envoie lui-même |
 | Assignés à moi | Identifier le livrable attendu | Synthèse du ticket, livrables, écrans Figma concernés, points d'attention, branche à créer, puis mise à jour de la maquette par conversation |
 | Mentions | Répondre à une sollicitation | Contexte de l'échange et points à clarifier avant de répondre ; la réponse est rédigée par le designer |
 | Créés par moi | Suivre un ticket | Avancement, planning (jalon, échéance, sprint) et travail restant |
